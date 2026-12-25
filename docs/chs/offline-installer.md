@@ -21,7 +21,7 @@ layout: page
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
   ">
-    澪刻·离线安装包
+    澪刻・离线安装包
   </h1>
   <p style="font-size: 1.4rem; color: var(--vp-c-text-2); max-width: 600px; margin: 0 auto;">
     版本特定的便携式本地化一键安装包
