@@ -275,6 +275,52 @@ export default defineConfig({
         logoLink: '/ja/'
       }
     },
+    ko: {
+      label: '한국어',
+      title: 'LocalizedKorabli',
+      lang: 'ko-KR',
+      link: '/ko/',
+      themeConfig: {
+        darkModeSwitchLabel: '테마',
+        lightModeSwitchTitle: '라이트 모드로 전환',
+        darkModeSwitchTitle: '다크 모드로 전환',
+        sidebarMenuLabel: '메뉴',
+        returnToTopLabel: '맨 위로',
+        langMenuLabel: '언어 선택',
+        outline: { label: '이 페이지의 목차' },
+        nav: [
+          { text: '홈', link: '/ko/' },
+          {
+            text: '다운로드',
+            items: [
+              { text: '게임 클라이언트 현지화', link: '/ko/lk-next' },
+              { text: 'LGC 및 МОСТ 현지화', link: '/ko/lk-lateral' }
+            ]
+          },
+          { text: '소개', link: '/ko/about' }
+        ],
+        sidebar: [
+          {
+            text: '게임 클라이언트 현지화',
+            items: [
+              { text: '온라인 설치 프로그램', link: '/ko/lk-next' },
+              { text: '오프라인 패키지', link: '/ko/offline-installer' }
+            ]
+          },
+          {
+            text: 'LGC 및 МОСТ 현지화',
+            items: [
+              { text: 'LK Lateral', link: '/ko/lk-lateral' }
+            ]
+          }
+        ],
+        footer: {
+          message: '본 팀 및 프로젝트는 Леста Игры와 공식적인 관련이 없습니다. 모든 게임 리소스의 저작권은 원 권리자에게 있습니다.',
+          copyright: `© 2023–${new Date().getFullYear()} LocalizedKorabli. All Rights Reserved.`
+        },
+        logoLink: '/ko/'
+      }
+    },
     ru: {
       label: 'Русский',
       lang: 'ru-RU',

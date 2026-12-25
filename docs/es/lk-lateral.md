@@ -45,7 +45,7 @@ layout: page
   <p class="custom-block-title">Soporte completo</p>
   <ul>
     <li><strong>Multi-OS</strong>: Compatible con Windows 10 / 11 (64 bits)</li>
-    <li><strong>Multilingüe</strong>: Interfaz disponible en inglés, chino simplificado, chino tradicional, japonés, alemán y español, con paquetes de localización para estos (y otros) idiomas</li>
+    <li><strong>Multilingüe</strong>: Interfaz disponible en inglés, chino simplificado, chino tradicional, japonés, alemán, español y coreano, con paquetes de localización para estos (y otros) idiomas</li>
   </ul>
 </div>
 </div>

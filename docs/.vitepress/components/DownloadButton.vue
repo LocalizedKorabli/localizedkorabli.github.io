@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
 
-type Locale = 'chs' | 'cht' | 'de' | 'en' | 'es' | 'ja' | 'ru'
+type Locale = 'chs' | 'cht' | 'de' | 'en' | 'es' | 'ja' | 'ko' | 'ru'
 
 const props = defineProps<{
   locale: Locale
@@ -194,6 +194,26 @@ const texts: Record<Locale, {
     win7Kb3: 'KB3063858',
     win7Kb2: 'KB2999226',
     close: '閉じる',
+  },
+  ko: {
+    btnText: '다운로드',
+    modalTitle: 'LK Next 다운로드',
+    msixColTitle: 'MSIX 설치 프로그램',
+    msixColNote: 'Windows 10/11 지원',
+    exeColTitle: 'EXE 설치 프로그램',
+    exeColNote: 'Windows 7/8/10/11 지원',
+    directLabel: '직접 다운로드',
+    directDesc: 'EXE 설치 프로그램 직접 다운로드',
+    storeLabel: 'Microsoft Store',
+    storeDesc: 'Microsoft Store를 통해 설치',
+    storeBtn: 'Store에서 받기',
+    msixLabel: '직접 다운로드',
+    msixDesc: 'MSIX 설치 프로그램 직접 다운로드',
+    win7Title: 'Windows 7 사용자 안내',
+    win7Body: 'Windows 7에서 프로그램이 실행되지 않는 경우 다음 패치를 순서대로 설치해 보세요:',
+    win7Kb3: 'KB3063858',
+    win7Kb2: 'KB2999226',
+    close: '닫기',
   },
   ru: {
     btnText: 'Скачать',

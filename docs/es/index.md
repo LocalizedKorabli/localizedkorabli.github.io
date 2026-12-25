@@ -21,5 +21,5 @@ features:
   - title: Entrega puntual
     details: Seguimos estrictamente los calendarios de actualización del servidor Live/PT. Obtén tus paquetes de localización inmediatamente tras el lanzamiento de una nueva versión.
   - title: Soporte multilingüe
-    details: Actualmente cubrimos inglés, chino simplificado, chino tradicional, japonés, alemán y español. Cerrando la brecha para jugadores de todas las regiones.
+    details: Actualmente cubrimos inglés, chino simplificado, chino tradicional, japonés, alemán, español y coreano. Cerrando la brecha para jugadores de todas las regiones.
 ---

@@ -45,7 +45,7 @@ layout: page
   <p class="custom-block-title">Volle Unterstützung</p>
   <ul>
     <li><strong>Multi-OS</strong>: Unterstützt Windows 10 / 11 (64-Bit)</li>
-    <li><strong>Mehrsprachig</strong>: Unterstützt die Anzeige der Benutzeroberfläche in Englisch, vereinfachtem Chinesisch, traditionellem Chinesisch, Japanisch, Deutsch und Spanisch, mit Lokalisierungspaketen für diese (und weitere) Sprachen</li>
+    <li><strong>Mehrsprachig</strong>: Unterstützt die Anzeige der Benutzeroberfläche in Englisch, vereinfachtem Chinesisch, traditionellem Chinesisch, Japanisch, Deutsch, Spanisch und Koreanisch, mit Lokalisierungspaketen für diese (und weitere) Sprachen</li>
   </ul>
 </div>
 </div>

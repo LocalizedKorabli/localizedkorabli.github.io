@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, computed, onMounted } from 'vue'
 
-type Locale = 'chs' | 'cht' | 'de' | 'en' | 'es' | 'ja' | 'ru'
+type Locale = 'chs' | 'cht' | 'de' | 'en' | 'es' | 'ja' | 'ko' | 'ru'
 
 const props = defineProps<{
   locale: Locale
@@ -17,6 +17,7 @@ const labels: Record<Locale, string> = {
   en: 'Download',
   es: 'Descargar',
   ja: 'ダウンロード',
+  ko: '다운로드',
   ru: 'Скачать',
 }
 

@@ -50,7 +50,7 @@ layout: page
   <ul>
     <li><strong>Multi-OS</strong>: Unterstützt Windows 7 / 8 / 10 / 11 (64-Bit)</li>
     <li><strong>Multi-Route</strong>: Unterstützt Tencent Cloud, Cloudflare, Gitee, GitLab und andere Routen für eine optimale Download-Erfahrung weltweit</li>
-    <li><strong>Mehrsprachig</strong>: Unterstützt die Anzeige der Benutzeroberfläche in Englisch, vereinfachtem Chinesisch, traditionellem Chinesisch, Japanisch, Deutsch und Spanisch, mit entsprechenden Lokalisierungspaketen</li>
+    <li><strong>Mehrsprachig</strong>: Unterstützt die Anzeige der Benutzeroberfläche in Englisch, vereinfachtem Chinesisch, traditionellem Chinesisch, Japanisch, Deutsch, Spanisch und Koreanisch, mit entsprechenden Lokalisierungspaketen</li>
   </ul>
 </div>
 </div>

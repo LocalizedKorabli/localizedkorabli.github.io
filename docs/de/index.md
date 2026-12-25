@@ -21,5 +21,5 @@ features:
   - title: Pünktliche Bereitstellung
     details: Wir halten uns strikt an die Update-Zeitpläne des Live-/PT-Servers. Erhalte deine Lokalisierungspakete sofort nach der Veröffentlichung einer neuen Version.
   - title: Mehrsprachige Unterstützung
-    details: Derzeit werden Englisch, vereinfachtes Chinesisch, traditionelles Chinesisch, Japanisch, Deutsch und Spanisch abgedeckt. Wir überbrücken die Lücke für Spieler aus allen Regionen.
+    details: Derzeit werden Englisch, vereinfachtes Chinesisch, traditionelles Chinesisch, Japanisch, Deutsch, Spanisch und Koreanisch abgedeckt. Wir überbrücken die Lücke für Spieler aus allen Regionen.
 ---

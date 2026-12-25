@@ -50,7 +50,7 @@ layout: page
   <ul>
     <li><strong>Multi-OS</strong>: Compatible con Windows 7 / 8 / 10 / 11 (64 bits)</li>
     <li><strong>Multi-ruta</strong>: Compatible con Tencent Cloud, Cloudflare, Gitee, GitLab y otras rutas para garantizar una experiencia de descarga óptima para jugadores de todo el mundo</li>
-    <li><strong>Multilingüe</strong>: Interfaz disponible en inglés, chino simplificado, chino tradicional, japonés, alemán y español, con paquetes de localización para cada idioma</li>
+    <li><strong>Multilingüe</strong>: Interfaz disponible en inglés, chino simplificado, chino tradicional, japonés, alemán, español y coreano, con paquetes de localización para cada idioma</li>
   </ul>
 </div>
 </div>
